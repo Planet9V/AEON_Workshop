@@ -1,0 +1,19 @@
+const express = require('express');
+const cors = require('cors');
+const canvasRouter = require('./api/canvas');
+
+const app = express();
+const port = process.env.PORT || 3001;
+
+app.use(cors());
+app.use(express.json());
+
+app.use('/api/canvas', canvasRouter);
+
+app.get('/', (req, res) => {
+  res.send('Cyber-62443-Assure Backend');
+});
+
+app.listen(port, () => {
+  console.log(`Server listening at http://localhost:${port}`);
+});
