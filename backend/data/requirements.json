@@ -1,0 +1,42 @@
+[
+  {
+    "id": "SR 1.1",
+    "description": "Ensure the unique identification and authentication of all users (human, process, or device).",
+    "sl": 1
+  },
+  {
+    "id": "SR 1.2",
+    "description": "Enforce password complexity.",
+    "sl": 1
+  },
+  {
+    "id": "SR 1.3",
+    "description": "Provide a session lock that engages after a fixed period of inactivity.",
+    "sl": 1
+  },
+  {
+    "id": "SR 2.1",
+    "description": "Enforce multifactor authentication for all interactive remote access sessions.",
+    "sl": 2
+  },
+  {
+    "id": "SR 2.2",
+    "description": "Uniquely identify and authenticate all non-human users.",
+    "sl": 2
+  },
+  {
+    "id": "SR 3.1",
+    "description": "Use cryptography to protect authentication feedback.",
+    "sl": 3
+  },
+  {
+    "id": "SR 3.2",
+    "description": "Implement a mechanism that prevents the reuse of passwords.",
+    "sl": 3
+  },
+  {
+    "id": "SR 4.1",
+    "description": "Use hardware-based authentication mechanisms.",
+    "sl": 4
+  }
+]
